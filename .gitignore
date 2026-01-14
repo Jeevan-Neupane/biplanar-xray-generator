@@ -1,0 +1,65 @@
+# Build artifacts
+build/
+bin/
+lib/
+*.exe
+*.out
+*.app
+drr_gen
+DRRgenerator
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.gch
+*.pch
+
+# Medical imaging data (large files)
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+*.dcm
+*.dicom
+mhd_files/
+data/raw/
+data/preprocessed/
+outputs/
+CT_result/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
